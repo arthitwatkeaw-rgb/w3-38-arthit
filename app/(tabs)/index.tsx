@@ -8,15 +8,18 @@ export default function App(){
     return(
         <View style={styles.box}>
             <Text  style={styles.textTitle}>HOME</Text>
-            <Button title="ไปหน้า 2" onPress={() => router.navigate('/rectangle')}/>
+            <Button title="คำนวนพื้นที่สี่เหลี่ยม" onPress={() => router.navigate('/rectangle')}/>
+            <Button title="คำนวนพื้นที่นิ้วเป็นเซนติเมตร" onPress={() => router.navigate('/inches')}/>
         </View>
+        
+       
     )
 }
 
 const styles =StyleSheet.create({
     box:{
         flex: 2,
-        backgroundColor: "black",
+        backgroundColor: "orange",
         justifyContent:"center",
         alignItems:"center"
     },

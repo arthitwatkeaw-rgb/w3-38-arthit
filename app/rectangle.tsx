@@ -36,15 +36,15 @@ function rectanglaCal(){
             />
             
 
-           <Button title ="คำนวน" onPress={() => rectanglaCal()} />
+           <Button  title ="คำนวน" onPress={() => rectanglaCal()}  />
         </View>
     )
 }
 
-const styles =StyleSheet.create({
+const styles =StyleSheet.create({   
     box:{
         flex:4,
-        backgroundColor: "green",
+        backgroundColor: "orange",
         justifyContent:"center",
         alignItems:"center",
         gap:22
@@ -57,8 +57,8 @@ const styles =StyleSheet.create({
 
     textInput:{
         fontSize:22,
-        borderWidth:1,
-        borderColor:"white",
+        borderWidth:3,
+        borderColor:"yellow",
         width:"80%",
         borderRadius: 22,
     }
